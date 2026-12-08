@@ -3,65 +3,118 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Factual Horizons — Beiträge</title>
-  <meta name="description" content="Beiträge und Recherchen von Factual Horizons.">
-  <meta name="color-scheme" content="only light">
+  <title>Factual Horizons — Beiträge &amp; Analysen · Arcfield</title>
+  <meta name="description" content="Beiträge, Szenario-Essays und evidenzbasierte Analysen von Factual Horizons (DE/EN).">
+  <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://horizons.arcfield.studio/">
+  <link rel="alternate" hreflang="de" href="https://horizons.arcfield.studio/">
+  <link rel="alternate" hreflang="en" href="https://horizons.arcfield.studio/index-en.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Factual Horizons — Beiträge">
-  <meta property="og:description" content="Beiträge und Recherchen.">
+  <meta property="og:title" content="Factual Horizons — Beiträge &amp; Analysen">
+  <meta property="og:description" content="Zweisprachige Beiträge und Szenario-Analysen mit offener Quellentransparenz.">
   <meta property="og:url" content="https://horizons.arcfield.studio/">
+  <script src="theme.js"></script>
+  <script src="language.js"></script>
+  <link rel="preload" href="assets/fonts/inter-var-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="assets/survey-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <script src="language.js"></script>
 </head>
 <body>
-  <!--
-  THESIS: Factual Horizons is a plain index of articles, not a publication manifesto.
-  OWN-WORLD: White page, black type, thin black rules, one sans-serif family and no decorative color.
-  STORY: Readers scan dates and titles, choose an article, and can switch languages.
-  FIRST VIEWPORT: Wordmark and language toggle above a single left-aligned article list.
-  FORM: Minimal bilingual reading index; only published material, imprint and email on the legal page.
-  -->
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="index.html?lang=de" aria-label="Factual Horizons — Startseite">
-        <span>FACTUAL HORIZONS</span>
+      <a class="brand-stack" href="index.html?lang=de" aria-label="Factual Horizons — Startseite">
+        <img class="brand-logo" src="assets/arcfield-logo.svg" alt="" width="24" height="24" aria-hidden="true">
+        <span class="brand-stack-text">
+          <span>FACTUAL</span>
+          <span>HORIZONS</span>
+        </span>
       </a>
-      <div class="language-switch" aria-label="Sprache wählen">
-        <a href="index.html?lang=de" lang="de" aria-current="page">DE</a>
-        <a href="index-en.html?lang=en" lang="en">EN</a>
+
+      <nav aria-label="Hauptnavigation">
+        <ul class="wb-nav-center">
+          <li><a href="index.html?lang=de" aria-current="page">Beiträge</a></li>
+          <li><a href="https://arcfield.studio/">Arcfield Studio</a></li>
+          <li><a href="https://normwerk.arcfield.studio/">Tools (Normwerk)</a></li>
+          <li><a href="https://portfolio.arcfield.studio/">Projekte (Portfolio)</a></li>
+        </ul>
+      </nav>
+
+      <div class="wb-nav-right">
+        <button class="search-trigger" type="button" data-search-open aria-label="Arcfield-Ökosystem durchsuchen (Strg+K)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+          <span>Suche</span>
+          <kbd>⌘K</kbd>
+        </button>
+
+        <div class="lang-inline" aria-label="Sprache wählen">
+          <a href="index.html?lang=de" lang="de" aria-current="page">DE</a>
+          <span aria-hidden="true">/</span>
+          <a href="index-en.html?lang=en" lang="en">EN</a>
+        </div>
+
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Zum dunklen Design wechseln">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <main id="main">
-    <section class="section wrap" id="beitraege" aria-labelledby="beitraege-title">
-      <h1 id="beitraege-title">Beiträge</h1>
-      <ol class="article-list">
-        <li class="article-row">
-          <time datetime="2026-06-22">22. Juni 2026</time>
-          <div>
-            <h3><a href="articles/zwischen-utopie-und-kontrollstaat.html">Zwischen Utopie und Kontrollstaat: Das demografische und gesellschaftliche Dilemma des Jahres 2200</a></h3>
+  <main id="main" class="hz-main">
+    <section class="wrap" id="beitraege" aria-labelledby="beitraege-title">
+      <div class="hz-toolbar">
+        <div>
+          <span class="wb-pill">Journal · DE / EN · Ohne Werbung</span>
+          <h1 id="beitraege-title">Beiträge &amp; Analysen</h1>
+          <p>Zweisprachige Szenario-Essays und vergleichende Recherchen mit offener Quellentransparenz.</p>
+        </div>
+        <a class="wb-btn" href="https://arcfield.studio/">← Zur Arcfield-Übersicht</a>
+      </div>
+
+      <ol class="hz-grid">
+        <li class="hz-card">
+          <div class="hz-card-meta">
+            <time datetime="2026-06-22">22. Juni 2026</time>
+            <span class="wb-pill">Szenario-Essay</span>
+          </div>
+          <h2><a href="articles/zwischen-utopie-und-kontrollstaat.html">Zwischen Utopie und Kontrollstaat: Das demografische und gesellschaftliche Dilemma des Jahres 2200</a></h2>
+          <p>Ein Szenario-Essay über drei mögliche demografische Pfade, die Transformation des Ruhrgebiets und den Konflikt zwischen individueller Freiheit und technischer Prävention.</p>
+          <div class="hz-card-foot">
+            <span class="mono" style="font-size:0.74rem;color:var(--ink-3);">DE · Auch auf EN</span>
+            <a class="hz-read-link" href="articles/zwischen-utopie-und-kontrollstaat.html">Beitrag lesen →</a>
           </div>
         </li>
-        <li class="article-row">
-          <time datetime="2026-06-22">22. Juni 2026</time>
-          <div>
-            <h3><a href="articles/krise-oder-kosmos.html">Krise oder Kosmos? Die Debatte um das globale Investitions-Dilemma</a></h3>
+
+        <li class="hz-card">
+          <div class="hz-card-meta">
+            <time datetime="2026-06-22">22. Juni 2026</time>
+            <span class="wb-pill">Analyse</span>
+          </div>
+          <h2><a href="articles/krise-oder-kosmos.html">Krise oder Kosmos? Die Debatte um das globale Investitions-Dilemma</a></h2>
+          <p>Sollten private und staatliche Mittel vorrangig akute Krisen auf der Erde lindern — oder ist die langfristige Erschließung des Weltraums eine nachhaltigere Investition?</p>
+          <div class="hz-card-foot">
+            <span class="mono" style="font-size:0.74rem;color:var(--ink-3);">DE · Auch auf EN</span>
+            <a class="hz-read-link" href="articles/krise-oder-kosmos.html">Beitrag lesen →</a>
           </div>
         </li>
       </ol>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <nav class="footer-links" aria-label="Rechtliches">
+  <footer class="wb-footer">
+    <div class="wrap wb-footer-inner">
+      <div class="wb-footer-status">HORIZONS.ARCFIELD.STUDIO · EVIDENZBASIERTE BEITRÄGE · DE / EN</div>
+      <nav class="wb-footer-links" aria-label="Rechtliches und Netzwerk">
+        <a href="https://arcfield.studio/">Arcfield Studio</a>
+        <a href="https://arcfield.studio/privacy.html">Datenschutz</a>
         <a href="https://arcfield.studio/impressum.html">Impressum</a>
       </nav>
     </div>
   </footer>
+
+  <script src="search.js" defer></script>
 </body>
 </html>
