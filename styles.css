@@ -130,7 +130,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 /* =========================== UNIFIED WORKBENCH HEADER ===================== */
 .site-header {
   position: sticky;
-  top: 0;
+  top: 44px;
   z-index: 40;
   background: var(--header-bg);
   backdrop-filter: blur(20px) saturate(160%);
@@ -768,3 +768,15 @@ body.cmd-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Arcfield-Leiste wie Normwerk */
+html{scroll-padding-top:140px}
+.nw-af-strip{position:sticky;top:0;z-index:90;display:flex;flex:none;align-items:center;gap:28px;height:44px;padding:0 16px;color:#ECECE6;background:#0F0F10;border-bottom:1px solid rgba(255,255,255,.16)}
+.nw-af-brand{display:flex;flex:0 0 auto;align-items:center;gap:9px;color:#ECECE6;text-decoration:none}
+.nw-af-brand img{display:block;width:22px;height:22px;filter:invert(1)}
+.nw-af-brand-text{display:flex;flex-direction:column;font-size:10px;font-weight:700;line-height:1.08;letter-spacing:.24em}
+.nw-af-nav{display:flex;align-items:center;min-width:0;gap:20px}
+.nw-af-nav a{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;color:#9A978D;text-decoration:none}
+.nw-af-nav a:hover,.nw-af-nav a[aria-current="page"]{color:#ECECE6}
+.nw-af-crumb{flex:0 0 auto;margin-left:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:#ECECE6}
+@media(max-width:760px){.nw-af-strip{gap:14px;padding:0 12px}.nw-af-nav{gap:14px}.nw-hide-s{display:none}}
