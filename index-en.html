@@ -19,13 +19,13 @@
   <link rel="preload" href="assets/fonts/inter-var-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="assets/survey-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-</head>
+<script>try{var l=localStorage.getItem('arcfield-language')||localStorage.getItem('arcfield-alpha-language')||'';var q=new URLSearchParams(location.search).get('lang');if(q==='de'||l==='de'){location.replace('index.html'+location.hash);}}catch(e){}</script></head>
 <body class="hz-index">
   <a class="skip-link" href="#main">Skip to content</a>
 <div class="nw-af-strip">
-<a class="nw-af-brand" href="https://arcfield.studio/"><img src="https://arcfield.studio/assets/arcfield-logo.svg" width="22" height="22" alt="" aria-hidden="true"><span class="nw-af-brand-text"><span>ARCFIELD</span><span>STUDIO</span></span></a>
-<nav class="nw-af-nav" aria-label="Hauptnavigation"><a href="https://arcfield.studio/">Übersicht</a><a href="https://normwerk.arcfield.studio/" class="nw-hide-s">Tools (Normwerk)</a><a href="https://portfolio.arcfield.studio/" class="nw-hide-s">Projekte (Portfolio)</a><a href="https://horizons.arcfield.studio/" aria-current="page">Horizons</a></nav>
-<span class="nw-af-crumb">HORIZONS</span>
+<a class="nw-af-brand" href="https://arcfield.studio/"><img src="https://arcfield.studio/assets/arcfield-logo.svg" width="22" height="22" alt="" aria-hidden="true"><span class="nw-af-brand-text"><span>HORIZONS</span><span>JOURNAL</span></span></a>
+<nav class="nw-af-nav" aria-label="Main navigation"><a href="https://arcfield.studio/">Overview</a><a href="https://normwerk.arcfield.studio/" class="nw-hide-s">Tools</a><a href="https://portfolio.arcfield.studio/" class="nw-hide-s">Projects</a><a href="https://horizons.arcfield.studio/" aria-current="page">Horizons</a></nav>
+<span class="nw-af-tools"><button type="button" class="nw-af-search" data-search-open aria-label="Search (Ctrl+K)" title="Search (Ctrl+K)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></button><select class="nw-af-lang" aria-label="Choose language"><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="hi">हिन्दी</option><option value="zh">中文</option><option value="ja">日本語</option></select></span>
 </div>
 
   <header class="site-header">
@@ -118,5 +118,5 @@
   </footer>
 
   <script src="search.js" defer></script>
-</body>
+<script>(function(){var K="arcfield-language",A="arcfield-alpha-language",L=["en","de","fr","es","hi","zh","ja"];function g(k){try{return localStorage.getItem(k)||""}catch(e){return ""}}function s(k,v){try{localStorage.setItem(k,v)}catch(e){}}var q=new URLSearchParams(location.search).get("lang");var cur=L.indexOf(q)>-1?q:(L.indexOf(g(K))>-1?g(K):(L.indexOf(g(A))>-1?g(A):"en"));var sel=document.querySelector(".nw-af-lang");if(sel){sel.value=cur;sel.addEventListener("change",function(){var v=sel.value;s(K,v);s(A,v);var p=new URLSearchParams(location.search);p.set("lang",v);location.search=p.toString();});}})();</script></body>
 </html>
